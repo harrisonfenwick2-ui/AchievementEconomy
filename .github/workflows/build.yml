@@ -21,12 +21,15 @@ jobs:
 
       - name: Set up Gradle
         uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: '8.14.3'
 
-      - name: Build Fabric mod
-        run: gradle build
+      - name: Build mod
+        working-directory: ae_project
+        run: gradle build --no-daemon
 
-      - name: Upload mod JAR
+      - name: Upload JAR
         uses: actions/upload-artifact@v4
         with:
           name: AchievementEconomy-JAR
-          path: build/libs/*.jar
+          path: ae_project/build/libs/*.jar
