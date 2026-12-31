@@ -1,0 +1,10 @@
+{
+  "item.achievement_economy.coin": "Coin",
+  "item.achievement_economy.return_token": "Market Return Token",
+  "message.achievement_economy.reward": "You earned %s coins for completing %s!",
+  "message.achievement_economy.balance": "Your balance: %s coins",
+  "message.achievement_economy.market": "Welcome to the Marketplace! Use the specialist merchants to trade.",
+  "message.achievement_economy.return_missing": "No return token found. Use /market first.",
+  "message.achievement_economy.return_fail": "Your saved return dimension is unavailable. Your token has been kept.",
+  "message.achievement_economy.returned": "Returned to your saved location."
+}

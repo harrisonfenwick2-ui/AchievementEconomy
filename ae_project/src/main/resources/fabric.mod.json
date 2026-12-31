@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "id": "achievement_economy",
+  "version": "${version}",
+  "name": "Achievement Economy",
+  "description": "Earn coins from vanilla advancements and spend them with specialist merchants in a custom marketplace dimension.",
+  "authors": [
+    "Achievement Economy"
+  ],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.achievementeconomy.AchievementEconomy"
+    ],
+    "client": [
+      "com.achievementeconomy.AchievementEconomyClient"
+    ]
+  },
+  "mixins": [
+    "achievement_economy.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
